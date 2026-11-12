@@ -1,0 +1,55 @@
+1|14/10/1066|Battle of Hastings|Battle|Hastings|East Sussex|England|William the Conqueror|Norman Duke|1066|1066
+2|25/12/1066|Coronation of William I|Monarchy|Westminster Abbey|London|England|William I|King of England|1066|1066
+3|01/08/1086|Completion of Domesday Book|Government|Winchester|Hampshire|England|William I|King|1085|1086
+4|15/06/1215|Signing of Magna Carta|Law|Runnymede|Surrey|England|King John|Monarch|1215|1215
+5|20/01/1265|De Montfort Parliament|Politics|Westminster|London|England|Simon de Montfort|Earl of Leicester|1265|1265
+6|23/06/1314|Battle of Bannockburn|Battle|Bannockburn|Stirling|Scotland|Robert the Bruce|King of Scots|1314|1314
+7|26/08/1346|Battle of Crecy|Battle|Crecy|Northern France|England|Edward III|King|1346|1346
+8|24/06/1377|Accession of Richard II|Monarchy|London|London|England|Richard II|King|1377|1377
+9|15/06/1381|Peasants' Revolt|Revolt|London|London|England|Wat Tyler|Rebel Leader|1381|1381
+10|22/08/1485|Battle of Bosworth Field|Battle|Bosworth|Leicestershire|England|Henry Tudor|Claimant to Throne|1485|1485
+11|18/01/1486|Marriage of Henry VII and Elizabeth of York|Monarchy|Westminster|London|England|Henry VII|King|1486|1486
+12|02/05/1519|Beginning of Tudor Naval Expansion|Military|Portsmouth|Hampshire|England|Henry VIII|King|1519|1547
+13|03/11/1534|Act of Supremacy|Religion|London|London|England|Henry VIII|King|1534|1534
+14|29/05/1553|Foundation of Christ's Hospital|Education|London|London|England|Edward VI|King|1552|1553
+15|17/11/1558|Accession of Elizabeth I|Monarchy|London|London|England|Elizabeth I|Queen|1558|1558
+16|08/08/1588|Defeat of Spanish Armada|Military|English Channel|South East|England|Elizabeth I|Queen|1588|1588
+17|24/03/1603|Union of the Crowns|Monarchy|London|London|England|James VI and I|King|1603|1603
+18|05/11/1605|Gunpowder Plot Discovered|Conspiracy|Westminster|London|England|Guy Fawkes|Conspirator|1605|1605
+19|15/06/1628|Petition of Right|Law|Westminster|London|England|Charles I|King|1628|1628
+20|23/10/1642|Battle of Edgehill|Battle|Edgehill|Warwickshire|England|Charles I|King|1642|1642
+21|30/01/1649|Execution of Charles I|Politics|Whitehall|London|England|Charles I|Monarch|1649|1649
+22|29/05/1660|Restoration of the Monarchy|Monarchy|London|London|England|Charles II|King|1660|1660
+23|02/09/1666|Great Fire of London Begins|Disaster|London|London|England|Samuel Pepys|Diarist|1666|1666
+24|05/11/1688|Glorious Revolution|Politics|Torbay|Devon|England|William of Orange|Prince|1688|1689
+25|13/02/1689|Bill of Rights Approved|Law|Westminster|London|England|William III|King|1689|1689
+26|01/05/1707|Acts of Union Take Effect|Politics|London and Edinburgh|UK|United Kingdom|Queen Anne|Monarch|1707|1707
+27|21/07/1715|First Jacobite Rising|Rebellion|Perth|Perthshire|Scotland|James Francis Edward Stuart|Claimant|1715|1716
+28|16/04/1746|Battle of Culloden|Battle|Culloden|Highlands|Scotland|Bonnie Prince Charlie|Jacobite Leader|1746|1746
+29|09/03/1776|Publication of Wealth of Nations|Economics|Kirkcaldy|Fife|Scotland|Adam Smith|Economist|1776|1776
+30|18/01/1788|First Fleet Departs Britain|Exploration|Portsmouth|Hampshire|England|Arthur Phillip|Naval Officer|1787|1788
+31|18/06/1815|Battle of Waterloo|Battle|Waterloo|Belgium|United Kingdom|Duke of Wellington|Military Commander|1815|1815
+32|15/09/1830|Liverpool and Manchester Railway Opens|Transport|Liverpool|Merseyside|England|George Stephenson|Engineer|1830|1830
+33|01/08/1834|Slavery Abolition Act Takes Effect|Law|London|London|United Kingdom|William Wilberforce|Campaigner|1833|1834
+34|24/05/1844|Expansion of Railway Network|Industry|London|London|England|Isambard Kingdom Brunel|Engineer|1840|1859
+35|28/09/1864|International Workingmen's Association Founded|Politics|London|London|England|Karl Marx|Political Thinker|1864|1864
+36|22/01/1901|Death of Queen Victoria|Monarchy|Osborne House|Isle of Wight|England|Queen Victoria|Monarch|1901|1901
+37|04/08/1914|Britain Enters First World War|War|London|London|United Kingdom|Herbert Asquith|Prime Minister|1914|1918
+38|01/07/1916|Battle of the Somme Begins|Battle|Somme|France|United Kingdom|Douglas Haig|General|1916|1916
+39|11/11/1918|Armistice Day|War|London|London|United Kingdom|George V|King|1918|1918
+40|28/06/1919|Treaty of Versailles Signed|Diplomacy|Versailles|France|United Kingdom|David Lloyd George|Prime Minister|1919|1919
+41|06/12/1921|Anglo-Irish Treaty|Politics|London|London|United Kingdom|David Lloyd George|Prime Minister|1921|1921
+42|28/05/1928|Equal Franchise Act|Law|London|London|United Kingdom|Emmeline Pankhurst|Suffragette Leader|1928|1928
+43|03/09/1939|Britain Declares War on Germany|War|London|London|United Kingdom|Neville Chamberlain|Prime Minister|1939|1945
+44|10/07/1940|Battle of Britain Begins|Battle|Southern England|South East|England|Winston Churchill|Prime Minister|1940|1940
+45|06/06/1944|D-Day Landings|Military|Normandy|France|United Kingdom|Bernard Montgomery|Field Marshal|1944|1944
+46|08/05/1945|VE Day|War|London|London|United Kingdom|Winston Churchill|Prime Minister|1945|1945
+47|05/07/1948|National Health Service Founded|Health|London|London|United Kingdom|Aneurin Bevan|Health Minister|1948|1948
+48|06/02/1952|Accession of Elizabeth II|Monarchy|Sandringham|Norfolk|England|Elizabeth II|Queen|1952|1952
+49|29/07/1981|Royal Wedding of Charles and Diana|Monarchy|St Paul's Cathedral|London|England|Prince Charles|Heir Apparent|1981|1981
+50|15/06/1982|Falklands War Ends|War|Falkland Islands|South Atlantic|United Kingdom|Margaret Thatcher|Prime Minister|1982|1982
+51|09/11/1989|Fall of Berlin Wall Impact on UK Politics|Politics|London|London|United Kingdom|Margaret Thatcher|Prime Minister|1989|1989
+52|01/05/1997|Election of Tony Blair|Politics|London|London|United Kingdom|Tony Blair|Prime Minister|1997|1997
+53|31/07/2012|London Olympic Games|Sport|London|London|United Kingdom|Sebastian Coe|Organising Committee Chair|2012|2012
+54|23/06/2016|Brexit Referendum|Politics|United Kingdom|UK|United Kingdom|David Cameron|Prime Minister|2016|2016
+55|08/09/2022|Death of Elizabeth II|Monarchy|Balmoral Castle|Aberdeenshire|Scotland|Elizabeth II|Queen|2022|2022
