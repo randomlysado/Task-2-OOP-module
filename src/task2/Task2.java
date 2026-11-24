@@ -7,6 +7,7 @@ import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 
 class Historical {
+
     int eventID;
     LocalDate date;
     String event;
@@ -29,7 +30,9 @@ class Historical {
         return sb.toString();
     }
 }
+
 public class Task2 {
+
     enum DisplayMode {
         YEARRANGE,
         YEAR,
@@ -46,6 +49,7 @@ public class Task2 {
         mainMenu();
     }
 // loads in data from histicaldata.txt into the historyList array, each index holds a HistoricalEvent obj
+
     static void loadData() throws Exception {
         DateTimeFormatter dateFormat = DateTimeFormatter.ofPattern("dd/MM/yyyy");
         for (int x = 0; x < historyList.length; x++) {
@@ -71,6 +75,7 @@ public class Task2 {
         }
         sc.close();
     }
+
     static void mainMenu() {
         // 3 options: Select, Search and Exit program
         String opt = "";
@@ -97,6 +102,7 @@ public class Task2 {
             }
         }
     }
+
     static void displayMainMenu() {
         System.out.println("----History Codex----");
         System.out.println("Choose an Option:");
@@ -105,6 +111,7 @@ public class Task2 {
         System.out.println("Search................3");
         System.out.println("Exit..................0");
     }
+
     static void searchTFMenu() {
         boolean validDates = false;
         int sDate = 1066;
@@ -124,6 +131,7 @@ public class Task2 {
 
         searchTimeFrame(sDate, eDate);
     }
+
     static void searchTimeFrame(int sDate, int eDate) {
         ArrayList<Historical> newHistoryList = new ArrayList<>();
         for (int x = 0; x < historyList.length; x++) {
@@ -137,6 +145,7 @@ public class Task2 {
         }
         displayData(newHistoryArray);
     }
+
     static void searchYearMenu() {
         boolean validDates = false;
         int date = 1066;
@@ -152,6 +161,7 @@ public class Task2 {
         }
         searchYear(date);
     }
+
     static void searchYear(int date) {
         ArrayList<Historical> newHistoryList = new ArrayList<>();
         for (int x = 0; x < historyList.length; x++) {
@@ -165,6 +175,7 @@ public class Task2 {
         }
         displayData(newHistoryArray);
     }
+
     static void searchMenu() {
         System.out.println("----Search Mode----");
         System.out.println("Choose an Option:");
@@ -200,6 +211,7 @@ public class Task2 {
             }
         }
     }
+
     static void searchCountry(String Country) {
         ArrayList<Historical> newHistoryList = new ArrayList<>();
         for (int x = 0; x < historyList.length; x++) {
@@ -213,6 +225,7 @@ public class Task2 {
         }
         displayData(newHistoryArray);
     }
+
     static void searchCategory(String category) {
         ArrayList<Historical> newHistoryList = new ArrayList<>();
         for (int x = 0; x < historyList.length; x++) {
@@ -226,7 +239,14 @@ public class Task2 {
         }
         displayData(newHistoryArray);
     }
+
     static void displayData(Historical[] history) {
+        if (history.length == 0) {
+            System.out.println("-".repeat(26));
+            System.out.println("| No Events Fit Criteria! |");
+            System.out.println("-".repeat(23));
+
+        }
         switch (displayMode) {
             case YEAR:
                 for (int x = 0; x < history.length; x++) {
@@ -245,29 +265,29 @@ public class Task2 {
                 System.out.println("-".repeat(93));
                 break;
             case COUNTRY:
-                System.out.println("-".repeat(80));
-                System.out.printf("| %-10s | %-11s | %-50s|%n",
+                System.out.println("-".repeat(90));
+                System.out.printf("| %-10s | %-11s | %-60s|%n",
                         "Country", "No. events", "Details");
-                System.out.println("-".repeat(80));
+                System.out.println("-".repeat(90));
                 for (int x = 0; x < history.length; x++) {
                     String countryName = (x == 0) ? history[x].country : "";
                     String eventCount = (x == 0) ? String.valueOf(history.length) : "";
-                    System.out.printf("| %-10s | %-11s | %-50s|%n",
+                    System.out.printf("| %-10s | %-11s | %-60s|%n",
                             countryName, eventCount, history[x].startYear + ", " + history[x].eventID + ", " + history[x].event);
                 }
-                System.out.println("-".repeat(80));
+                System.out.println("-".repeat(90));
                 break;
             case CATEGORY:
-                System.out.println("-".repeat(80));
-                System.out.printf("| %-10s | %-11s | %-50s|%n",
+                System.out.println("-".repeat(90));
+                System.out.printf("| %-10s | %-11s | %-60s|%n",
                         "Category", "Event", "Character & Role");
-                System.out.println("-".repeat(80));
+                System.out.println("-".repeat(90));
                 for (int x = 0; x < history.length; x++) {
                     String categoryName = (x == 0) ? history[x].category : "";
-                    System.out.printf("| %-10s | %-11s | %-50s|%n",
+                    System.out.printf("| %-10s | %-11s | %-60s|%n",
                             categoryName, history[x].eventID + "(" + history[x].startYear + ")", history[x].character + ", " + history[x].characterRole);
                 }
-                System.out.println("-".repeat(80));
+                System.out.println("-".repeat(90));
                 break;
         }
     }
