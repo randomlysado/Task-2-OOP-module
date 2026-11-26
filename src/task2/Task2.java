@@ -26,7 +26,7 @@ class Historical {
         sb.append(event).append("\n");
         sb.append("Category: ").append(category).append("\n");
         sb.append("Place: ").append(place).append(", ").append(region).append(", ").append(country).append("\n");
-        sb.append("Character: ").append(character).append("\n");
+        sb.append("Character: ").append(character);
         return sb.toString();
     }
 }
@@ -124,7 +124,9 @@ public class Task2 {
                 eDate = sc.nextInt();
                 validDates = true;
             } catch (Exception e) {
-                System.out.println(e.toString());
+                System.out.println("Invalid Year");
+                sc.nextLine();
+
                 validDates = false;
             }
         }
@@ -155,7 +157,8 @@ public class Task2 {
                 date = sc.nextInt();
                 validDates = true;
             } catch (Exception e) {
-                System.out.println(e.toString());
+                System.out.println("Invalid Year");
+                sc.nextLine();
                 validDates = false;
             }
         }
@@ -245,12 +248,16 @@ public class Task2 {
             System.out.println("-".repeat(26));
             System.out.println("| No Events Fit Criteria! |");
             System.out.println("-".repeat(23));
+            return;
 
         }
         switch (displayMode) {
             case YEAR:
                 for (int x = 0; x < history.length; x++) {
+                    System.out.println("-".repeat(60));
                     System.out.println(history[x].toString());
+                    System.out.println("-".repeat(60));
+
                 }
                 break;
             case YEARRANGE:
